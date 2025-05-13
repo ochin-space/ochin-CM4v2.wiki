@@ -14,7 +14,7 @@ Built for drones, robots, and embedded systems where space and stability matter.
 - ⚡ **Wide input voltage** – 6V to 28V  
 - 📷 **CSI camera support**  
 - 🧩 **Breakout headers for GPIOs**  
-- 💾 **eMMC & microSD support**  
+- 💾 **eMMC support**  
 - 🌐 **Ethernet + WiFi support** (depends on CM4 model)  
 - 🛠️ **Optimized for OpenHD** digital FPV system
 
